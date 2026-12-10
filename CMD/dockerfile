@@ -1,0 +1,3 @@
+FROM almaLinux:9
+RUN dbf install -y
+
